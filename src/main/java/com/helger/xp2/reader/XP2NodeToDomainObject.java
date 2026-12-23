@@ -574,12 +574,12 @@ public final class XP2NodeToDomainObject
       _throwUnexpectedChildrenCount (aNode, "Expected no child!");
 
     final Object aValue = aNode.getValue ();
-    if (aValue instanceof BigInteger)
-      return new XP2NumericLiteral ((BigInteger) aValue);
-    if (aValue instanceof BigDecimal)
-      return new XP2NumericLiteral ((BigDecimal) aValue);
-    if (aValue instanceof String)
-      return new XP2StringLiteral ((String) aValue);
+    if (aValue instanceof BigInteger integer)
+      return new XP2NumericLiteral (integer);
+    if (aValue instanceof BigDecimal decimal)
+      return new XP2NumericLiteral (decimal);
+    if (aValue instanceof String string)
+      return new XP2StringLiteral (string);
     throw new XP2HandlingException (aNode, "Invalid node value type: " + aValue.getClass ());
   }
 
